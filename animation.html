@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation work</title>
+    <style>
+        header{
+            width: 100%;
+            height: 50px;
+            text-align: center;
+            padding-top: 10px;
+            font-size: 15px;
+            background-color: lightgray;
+        }
+        .main{
+            width: 100%;
+            height: 500px;
+            display: flex;
+            background-image: url(https://static.vecteezy.com/system/resources/thumbnails/023/812/047/small/horizontal-view-of-asphalt-road-with-bike-lens-background-of-trees-and-green-grass-with-pool-and-mountain-under-blue-sky-with-white-clouds-vector.jpg);
+            align-items: center;
+            background-color: lightblue;
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+        }
+        @keyframes moveCar {
+            0% {
+                left: -200px;
+            }
+            100% {
+                left: 100vw;
+            }
+        }
+        .car img{
+            width: 200px;
+            height: 100px;
+            animation: moveCar 5s linear infinite;
+            position: absolute;
+            background-color: black;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-image: url(https://cdn.pixabay.com/photo/2013/07/12/15/57/car-150861_960_720.png);
+            
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>animation work</h1>
+    </header>
+    <div class="main">
+        <div class="main">
+            <img src="" alt="">
+        </div>
+        <div class="car">
+            <img src="" alt="">
+        </div>
+        
+    </div>
+    
+</body>
+</html>
